@@ -8,32 +8,15 @@ This repository contains the code related to project OSIRIS. The repository is d
 
 Note: the database is not included in the repository.
 
-## API
-APIs must be invoked with the following mandatory parameters:
-* `type`: specify which information must be retrieved. It can be one of the following: `speed`, `course`, `flag`, `type`
-* `locality`: specify the area which extract information from. It can be one of the following: `bosforo`, `malta`.
+## Prerequisites
+* PHP >= 5.5
+* MySQL
+* Current version of the OSIRIS database
 
-The APIs return a `JSON` which contains for each type the total number of records, divided by category. For example, for the type `speed`, APIs return the following `JSON`:
+## License
+[Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
-`[
-  {
-     "Speed": "Exception",
-     "Total": 25812
-  },
-  {
-     "Speed": "High",
-     "Total": 2539
-  },
-  {
-     "Speed": "Medium",
-     "Total": 13751
-  },
-  {
-     "Speed": "Slow",
-     "Total": 90475
-  },
-  {
-     "Speed": "Very High",
-     "Total": 56609
-  }
-]` 
+## Getting the source
+Get the code by forking the GitHub repository and cloning your fork, or directly clone the main repository:
+
+`git clone git@github.com:alod83/osiris.git`
