@@ -5,6 +5,7 @@ This repository contains the code related to project OSIRIS. The repository is d
 * **cleaners**: it contains scripts used to clean the database
 * **crawlers**: it contains scripts used to crawl information from the Web (e.g. Vessel Finder)
 * **api**: it contains the API to access the database
+* **srp**: it implements a Ship Route Prediction algorithm
 
 Note: the database is not included in the repository.
 
