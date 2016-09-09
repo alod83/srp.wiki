@@ -11,6 +11,7 @@ Note: the database is not included in the repository.
 
 ## Prerequisites
 * PHP >= 5.5
+* Python 2.7
 * MySQL
 * Current version of the OSIRIS database
 
