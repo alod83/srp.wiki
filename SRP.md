@@ -5,13 +5,13 @@ The algorithm is based on association rules (Fp-growth) to establish relationshi
 
 The algorithm proposed by Deng is defined by the following two steps (mapped to relative directories in the code):
 * discretize
-1. split the area in different non overlapping cells (0.1° x 0.1°)
-2. map data to different clusters, depending on the current cell, speed and course
+- split the area in different non overlapping cells (0.1° x 0.1°)
+- map data to different clusters, depending on the current cell, speed and course
 * train 
-1. extract the most frequent routes through the Fp-growth algorithm and associate to each pair of cell the transition probability from a cell to the other
+- extract the most frequent routes through the Fp-growth algorithm and associate to each pair of cell the transition probability from a cell to the other
 * test
-1. given the current position, speed and course of the ship, extract the probabilities that the ship next steps fall in each cell
-2. use a Markov chain to mitigate some types of errors, such as non zero probability for a non-adjacent cell (Fig. 4).
+- given the current position, speed and course of the ship, extract the probabilities that the ship next steps fall in each cell
+- use a Markov chain to mitigate some types of errors, such as non zero probability for a non-adjacent cell (Fig. 4).
 
 
 ## References
