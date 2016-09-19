@@ -8,6 +8,8 @@ The algorithm proposed by Deng is defined by the following two steps (mapped to 
 * **train** : extract the most frequent routes through the Fp-growth algorithm and associate to each pair of cell the transition probability from a cell to the other
 * **test**: given the current position, speed and course of the ship, extract the probabilities that the ship next steps fall in each cell; use a Markov chain to mitigate some types of errors, such as non zero probability for a non-adjacent cell.
 
+## Usage
+First of all, be sure that all the SQL tables contained in the folder `dump` are loaded in your SQL server. Then modify the file `config.ini` with your parameters. Finally, run the command `sh run_srp.sh` from the directory `srp`.
 
 ## References
 [1] F.Deng,S.Guo,Y.Deng,H.Chu,Q.Zhu,andF.Sun, Vesseltrack information mining using ais data in Multisensor Fusion and Information Integration for Intelligent Systems (MFI), 2014 International Conference on, Sept 2014, pp. 1–6. 
