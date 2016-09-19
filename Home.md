@@ -6,6 +6,7 @@ This repository contains the code related to project OSIRIS. The repository is d
 * **crawlers**: it contains scripts used to crawl information from the Web (e.g. Vessel Finder)
 * **api**: it contains the API to access the database
 * **srp**: it implements a Ship Route Prediction algorithm
+* **dump**: it contains the structure of employed SQL tables
 
 Note: the database is not included in the repository.
 
