@@ -14,6 +14,7 @@ Note: the database is not included in the repository.
 * PHP >= 5.5
 * Python 2.7
 * [Python FP-Growth](https://github.com/enaeseth/python-fp-growth)
+* [Python MySQL connector](https://dev.mysql.com/downloads/connector/python/)
 * MySQL
 * Current version of the OSIRIS database
 * The repository `git@github.com:alod83/templates.git`
