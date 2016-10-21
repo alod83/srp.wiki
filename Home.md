@@ -17,7 +17,6 @@ Note: the database is not included in the repository.
 * [Python MySQL connector](https://dev.mysql.com/downloads/connector/python/)
 * MySQL
 * Current version of the OSIRIS database
-* The repository `git@github.com:alod83/templates.git`
 
 ## License
 [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
