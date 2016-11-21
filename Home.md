@@ -5,7 +5,7 @@ This repository contains the code related to project OSIRIS. The repository is d
 * **cleaners**: it contains scripts used to clean the database
 * **crawlers**: it contains scripts used to crawl information from the Web (e.g. Vessel Finder)
 * **api**: it contains the API to access the database
-* **srp**: it implements a Ship Route Prediction algorithm
+* **knn**: it implements a Ship Route Prediction algorithm based on K-Nearest Neighbor
 * **dump**: it contains the structure of employed SQL tables
 
 Note: the database is not included in the repository.
@@ -15,6 +15,7 @@ Note: the database is not included in the repository.
 * Python 2.7
 * [Python FP-Growth](https://github.com/enaeseth/python-fp-growth)
 * [Python MySQL connector](https://dev.mysql.com/downloads/connector/python/)
+* [scikit-learn](http://scikit-learn.org/stable/)
 * MySQL
 * Current version of the OSIRIS database
 
