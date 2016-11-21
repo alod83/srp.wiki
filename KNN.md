@@ -1,6 +1,6 @@
 # Ship Route Prediction 
 
-The directory `inn` implements the ship route prediction (SRP) algorithm based on [K-Nearest Neighbor](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm).
+The directory `knn` implements the ship route prediction (SRP) algorithm based on [K-Nearest Neighbor](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm).
 
 ## Usage
 First of all, be sure that all the SQL tables contained in the folder `dump` (located in the root directory) are loaded in your SQL server. Then modify the file `config.ini` with your parameters. 
