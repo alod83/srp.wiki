@@ -16,7 +16,7 @@ Note: the database is not included in the repository.
 * [Python FP-Growth](https://github.com/enaeseth/python-fp-growth)
 * [Python MySQL connector](https://dev.mysql.com/downloads/connector/python/)
 * [scikit-learn](http://scikit-learn.org/stable/)
-* MySQL
+* Postgres with Postgis
 * Current version of the OSIRIS database
 
 ## License
