@@ -1,7 +1,7 @@
 # Ship Route Prediction 
 
 The directory `knn` implements a ship route prediction (SRP) algorithm based on different multiclass classification algorithms:
-[K-Nearest Neighbor](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
+* [K-Nearest Neighbor](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
 * One-vs-One
 * One-vs-Rest
 * Naive Bayes: Bernoulli and Gaussian
