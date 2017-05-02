@@ -24,7 +24,7 @@ The predict script receives the following parameters as input:
 * -c heading - the value of the heading (mandatory)
 * -s speed - the value of the speed (mandatory)
 * -b basic_class - the value of the basic class of the ship (0 - small ship, 1 - big ship) (mandatory)
-* -a algorithm - the algorithm which must be used for prediction (optional, default value is knn). Allowed algorithms are: knn, gaussian-nb, bernoulli-nb, sgd, kernel-approx, linear-svm, decision-tree, one-vs-rest.
+* -a algorithm - the algorithm which must be used for prediction (optional, default value is knn). Allowed algorithms are: knn, gaussian-nb, bernoulli-nb, sgd, kernel-approx, linear-svm, decision-tree, one-vs-rest, one-vs-one.
 
 The output of prediction is a GeoJSON object with the following structure:
 `{
