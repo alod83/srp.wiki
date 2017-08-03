@@ -1,24 +1,20 @@
-# Welcome to the OSIRIS wiki!
+# Welcome to the Ship Route Prediction (SRP) Wiki!
 
-This repository contains the code related to project OSIRIS. The repository is divided in the following folders:
+This repository contains the code related to Ship Route Prediction. The repository is divided in the following folders:
 
-* **cleaners**: it contains scripts used to clean the database
-* **crawlers**: it contains scripts used to crawl information from the Web (e.g. Vessel Finder)
-* **api**: it contains the API to access the database
-* **knn**: it implements a Ship Route Prediction algorithm based on K-Nearest Neighbor
-* **dump**: it contains the structure of employed SQL tables
+* **srp**: a Ship Route Prediction algorithm based on Multiclass Classification Algorithms
+* **manage**: some scripts for management
+* **plot*: some scripts to plot data
 
 Note: the database is not included in the repository.
 
 ## Prerequisites
-* PHP >= 5.5
 * Python 2.7
-* [Python FP-Growth](https://github.com/enaeseth/python-fp-growth)
-* [Python MySQL connector](https://dev.mysql.com/downloads/connector/python/)
+* Python MySQL connector](https://dev.mysql.com/downloads/connector/python/)
 * [scikit-learn](http://scikit-learn.org/stable/)
 * [Python GeoJson](https://pypi.python.org/pypi/geojson)
 * Postgres with Postgis
-* Current version of the OSIRIS database
+* Current version of the SRP Dataset
 
 ## License
 [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
@@ -26,4 +22,4 @@ Note: the database is not included in the repository.
 ## Getting the source
 Get the code by forking the GitHub repository and cloning your fork, or directly clone the main repository:
 
-`git clone git@github.com:alod83/osiris.git`
+`git clone git@github.com:alod83/srp.git`
