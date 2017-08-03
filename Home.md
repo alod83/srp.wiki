@@ -4,7 +4,7 @@ This repository contains the code related to Ship Route Prediction. The reposito
 
 * **srp**: a Ship Route Prediction algorithm based on Multiclass Classification Algorithms
 * **manage**: some scripts for management
-* **plot*: some scripts to plot data
+* **plot**: some scripts to plot data
 
 Note: the database is not included in the repository.
 
