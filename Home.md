@@ -10,7 +10,7 @@ Note: the database is not included in the repository.
 
 ## Prerequisites
 * Python 2.7
-* Python MySQL connector](https://dev.mysql.com/downloads/connector/python/)
+* [Python MySQL connector](https://dev.mysql.com/downloads/connector/python/)
 * [scikit-learn](http://scikit-learn.org/stable/)
 * [Python GeoJson](https://pypi.python.org/pypi/geojson)
 * Postgres with Postgis
